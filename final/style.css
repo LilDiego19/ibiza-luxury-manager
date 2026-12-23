@@ -5,3 +5,9 @@
 @media print{#sidebar,#demo-note,.page-head,.actions,.back,footer,#notice,.print-hide{display:none!important}#app{display:block}main{padding:0}body{background:white}.panel,.document{box-shadow:none;border:0}.document{padding:0}}
 
 @media print{.document .page-head{display:flex!important}.document .page-head h2{font-size:22px}#screen:has(.document)>.panel:has(.document){display:block}#screen:has(.document)>.panel:not(:has(.document)){display:none}#screen:has(.document)>.panel:has(.document)>.panel-head{display:none}}
+
+/* Fase 4: mantener el contenido alineado arriba, también en listados cortos. */
+main{margin:0 auto}
+/* Mantener todas las etiquetas legibles y los controles accesibles en móviles estrechos. */
+@media(max-width:800px){nav button{min-height:44px}}
+@media(max-width:380px){nav button{justify-content:center;text-align:center;padding:7px 4px;font-size:12px}nav .nav-icon{display:none}}
