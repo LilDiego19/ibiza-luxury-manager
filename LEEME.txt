@@ -6,7 +6,9 @@ PUBLICACIÓN
 Sitio estático. Subir index.html, style.css, model.js y app.js juntos a la raíz del alojamiento elegido.
 No necesita compilador, dependencias, base de datos, backend ni credenciales.
 La versión autónoma HTML se puede abrir en un navegador que permita ejecutar JavaScript local.
-El enlace público aún no está publicado ni verificado.
+Publicado y verificado sin iniciar sesión el 23/12/2026:
+https://lildiego19.github.io/ibiza-luxury-manager/
+Repositorio público académico: https://github.com/LilDiego19/ibiza-luxury-manager
 
 ALCANCE
 Datos iniciales ficticios: 3 clientes, 3 proyectos, 3 presupuestos y 2 facturas.
@@ -25,7 +27,12 @@ PRUEBAS (Chrome, vista previa local, 23/12/2026)
 - Medidas responsive: 320, 390 y 768 px mediante iframes del mismo origen, 1363 px en vista completa de Chrome. Sin desbordamiento horizontal en las vistas comprobadas.
 - CSS: cinco colores base, neutros derivados y cuatro niveles tipográficos (14, 16, 19, 32 px).
 - Node: sintaxis JS válida.
-No se comprobó acceso a URL pública ni impresión/descarga física de PDF/TXT. El código original y la entrega final permanecen intactos.
+PRUEBA EN LA URL PÚBLICA (Chrome, 23/12/2026)
+- Acceso sin iniciar sesión y navegación de las seis secciones.
+- Informe incompleto: carga visible, error recuperable y conservación del contenido.
+- Ejemplo válido: 3 partidas, total 2.831,40 EUR; PRE-00013 pendiente, aprobado, FAC-00004 cobrada; búsqueda y filtro por informe, estado vacío y reinicio.
+- La impresión física/guardado de PDF y la descarga física de TXT no se comprobaron.
+Los sprints 1 y 2 y la entrega final permanecen intactos.
 
 CAMBIOS RESPECTO A LA COPIA ORIGINAL
 Versión Sprint 3 sin acceso a fase 4 y sin localStorage. Diseño y tipografía unificados.
